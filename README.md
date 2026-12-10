@@ -28,7 +28,7 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 ```
 
 ```bash
-cmake --build build --config Release --parallel
+cmake --build build --config Release --parallel 4
 ```
 
 ```bash
